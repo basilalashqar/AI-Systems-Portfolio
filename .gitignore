@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Mockup workspace (regenerable)
+_mockups/
+
+# Local notes
+.notes/
+*.local.md
